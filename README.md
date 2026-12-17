@@ -21,11 +21,11 @@
     </tr>
     <tr>
         <th>Temperature</th>
-        <td>12.8 °C</td><td>12.1 °C</td><td>11.6 °C</td><td>11.1 °C</td><td>11.2 °C</td><td>11.3 °C</td><td>12.4 °C</td><td>12.5 °C</td><td>13.4 °C</td><td>14.5 °C</td><td>14.8 °C</td><td>16.6 °C</td><td>16.7 °C</td><td>17.5 °C</td><td>16.4 °C</td><td>16.9 °C</td><td>17.1 °C</td><td>17.6 °C</td><td>17.3 °C</td><td>16.6 °C</td><td>15.7 °C</td><td>14.7 °C</td><td>14.4 °C</td><td>14.2 °C</td>
+        <td>12.8 °C</td><td>12.1 °C</td><td>11.6 °C</td><td>11.1 °C</td><td>11.2 °C</td><td>11.3 °C</td><td>12.4 °C</td><td>12.5 °C</td><td>13.4 °C</td><td>14.5 °C</td><td>14.8 °C</td><td>16.6 °C</td><td>16.7 °C</td><td>17.5 °C</td><td>16.4 °C</td><td>16.9 °C</td><td>17.1 °C</td><td>17.6 °C</td><td>16.5 °C</td><td>15.7 °C</td><td>14.8 °C</td><td>14 °C</td><td>14 °C</td><td>14.1 °C</td>
     </tr>
     <tr>
         <th>Wind</th>
-        <td>1.8 kph</td><td>0.7 kph</td><td>2.5 kph</td><td>4.7 kph</td><td>6.8 kph</td><td>9 kph</td><td>11.5 kph</td><td>13.3 kph</td><td>15.1 kph</td><td>17.3 kph</td><td>17.6 kph</td><td>19.1 kph</td><td>18.4 kph</td><td>16.2 kph</td><td>13.7 kph</td><td>11.5 kph</td><td>11.5 kph</td><td>11.9 kph</td><td>13 kph</td><td>10.4 kph</td><td>8.6 kph</td><td>7.6 kph</td><td>8.3 kph</td><td>8.6 kph</td>
+        <td>1.8 kph</td><td>0.7 kph</td><td>2.5 kph</td><td>4.7 kph</td><td>6.8 kph</td><td>9 kph</td><td>11.5 kph</td><td>13.3 kph</td><td>15.1 kph</td><td>17.3 kph</td><td>17.6 kph</td><td>19.1 kph</td><td>18.4 kph</td><td>16.2 kph</td><td>13.7 kph</td><td>11.5 kph</td><td>11.5 kph</td><td>11.9 kph</td><td>7.2 kph</td><td>7.2 kph</td><td>7.6 kph</td><td>9 kph</td><td>9.7 kph</td><td>10.1 kph</td>
     </tr>
 </table>
 
@@ -44,19 +44,19 @@
     </tr>
     <tr>
         <th>Weather</th>
-        <td><img src="https://cdn.weatherapi.com/weather/64x64/day/353.png"/></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/353.png"/></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"/></td>
+        <td><img src="https://cdn.weatherapi.com/weather/64x64/day/353.png"/></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/353.png"/></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/353.png"/></td>
     </tr>
     <tr>
         <th>Condition</th>
-        <td width="200px">Light rain shower</td><td width="200px">Light rain shower</td><td width="200px">Patchy rain nearby</td>
+        <td width="200px">Light rain shower</td><td width="200px">Light rain shower</td><td width="200px">Light rain shower</td>
     </tr>
     <tr>
         <th>Temperature</th>
-        <td>11.1 -  17.6 °C</td><td>12.8 -  17.5 °C</td><td>11.4 -  16.7 °C</td>
+        <td>11.1 -  17.6 °C</td><td>13.4 -  18 °C</td><td>11.8 -  19.5 °C</td>
     </tr>
     <tr>
         <th>Wind</th>
-        <td>19.1 kph</td><td>18.4 kph</td><td>14 kph</td>
+        <td>19.1 kph</td><td>16.6 kph</td><td>14 kph</td>
     </tr>
 </table>
 
