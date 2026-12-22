@@ -21,11 +21,11 @@
     </tr>
     <tr>
         <th>Temperature</th>
-        <td>13.3 °C</td><td>13.1 °C</td><td>12.7 °C</td><td>12.4 °C</td><td>12.3 °C</td><td>12.2 °C</td><td>12.2 °C</td><td>12.5 °C</td><td>13 °C</td><td>13.7 °C</td><td>15.2 °C</td><td>16.2 °C</td><td>16.7 °C</td><td>16.4 °C</td><td>16.9 °C</td><td>17 °C</td><td>16.9 °C</td><td>16.8 °C</td><td>16.6 °C</td><td>15.5 °C</td><td>14.5 °C</td><td>13.2 °C</td><td>12.8 °C</td><td>12.5 °C</td>
+        <td>13.3 °C</td><td>13.1 °C</td><td>12.7 °C</td><td>12.4 °C</td><td>12.3 °C</td><td>12.2 °C</td><td>12.4 °C</td><td>12.7 °C</td><td>13.2 °C</td><td>14 °C</td><td>14.8 °C</td><td>15.5 °C</td><td>16.8 °C</td><td>17.1 °C</td><td>17.4 °C</td><td>17.6 °C</td><td>17.2 °C</td><td>17.3 °C</td><td>16.2 °C</td><td>14.8 °C</td><td>13.8 °C</td><td>12.7 °C</td><td>12.5 °C</td><td>12.3 °C</td>
     </tr>
     <tr>
         <th>Wind</th>
-        <td>23 kph</td><td>22.7 kph</td><td>22 kph</td><td>21.2 kph</td><td>20.9 kph</td><td>20.5 kph</td><td>20.5 kph</td><td>20.5 kph</td><td>20.5 kph</td><td>20.2 kph</td><td>20.5 kph</td><td>21.2 kph</td><td>22.3 kph</td><td>21.6 kph</td><td>20.5 kph</td><td>19.4 kph</td><td>19.1 kph</td><td>18.7 kph</td><td>17.3 kph</td><td>15.5 kph</td><td>14 kph</td><td>13 kph</td><td>13.7 kph</td><td>14.4 kph</td>
+        <td>23 kph</td><td>22.7 kph</td><td>22 kph</td><td>21.2 kph</td><td>20.9 kph</td><td>20.5 kph</td><td>20.5 kph</td><td>20.5 kph</td><td>20.5 kph</td><td>20.2 kph</td><td>21.2 kph</td><td>22.7 kph</td><td>24.8 kph</td><td>24.1 kph</td><td>22.3 kph</td><td>20.9 kph</td><td>20.5 kph</td><td>19.8 kph</td><td>18.4 kph</td><td>16.6 kph</td><td>14.8 kph</td><td>13.7 kph</td><td>14.4 kph</td><td>15.1 kph</td>
     </tr>
 </table>
 
@@ -52,11 +52,11 @@
     </tr>
     <tr>
         <th>Temperature</th>
-        <td>12.2 -  17 °C</td><td>10.6 -  16.9 °C</td><td>10.7 -  15.8 °C</td>
+        <td>12.2 -  17.6 °C</td><td>10.7 -  16.2 °C</td><td>10.6 -  16.5 °C</td>
     </tr>
     <tr>
         <th>Wind</th>
-        <td>23 kph</td><td>16.2 kph</td><td>22 kph</td>
+        <td>24.8 kph</td><td>16.6 kph</td><td>23 kph</td>
     </tr>
 </table>
 
